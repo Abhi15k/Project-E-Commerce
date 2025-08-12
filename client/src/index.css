@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&family=Poppins:wght@300;400&display=swap');
+
+/* font-family: 'Playfair Display', serif;
+font-family: 'Poppins', sans-serif; */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+
+/* nav bar  */
+.navbar{
+  font-family: 'Poppins', sans-serif;
+  font-size: 17px;
+  line-height: 26px;
+  text-transform: uppercase;
+  box-shadow: 0 8px 6px -6px rgba(52, 47, 47, 0.865);
+  --webkit-box-shadow: 0 8px 6px -6px gray;
+  border-bottom: 0 solid gray !important;
+}
+
+.nav-link{
+  font-weight: 300 !important;
+}
+
+/* nav under Animation */
+.nav-link{
+  text-decoration: none;
+  font-size: 18px;
+  position: relative;
+}
+.nav-link::after{
+  content: '';
+  width: 0;
+  height: 3px;
+  background: #ff004f;
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  transition: 0.5s;
+}
+.nav-link:hover::after{
+  width: 100%;
+}
+
+.navbar-brand{
+  font-weight: 700;
+  font-family: 'roboto',sans-serif;
+  letter-spacing: 3px;
+}
+
+.footer{
+  color: white;
+  padding: 25px;
+  background-image: linear-gradient(to right, #434343 0%, black 100%);
+}
+
+.footer a{
+  text-decoration: none;
+  color: white;
+  padding: 10px;
+}
+
+.footer a:hover{
+  color: #ffefba;
+  border-bottom: 1px solid #ffefba;
+}
+
+/* ==========Page not found========== */
+.pnf{
+  display: flex;
+  min-height: 65vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.pnf-title{
+  font-size: 200px;
+  font-weight: 500;
+}
+
+.pnf-heading{
+  font-weight: normal;
+}
+
+.pnf-btn{
+  color: #000;
+  border: 1px solid black;
+  text-decoration: none;
+  padding: 10px;
+  margin-top: 10px;
+}
+/* ======contact us==== */
+.contactus{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  
+}
+
+.contactus div img{
+  width: 100%;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 8px 6px  rgba(52, 47, 47, 0.865);
+  --webkit-box-shadow: 0 8px 6px -6px gray;
+  border-bottom: 0 solid gray !important;
+}
+
+.contactus div img:hover{
+  transform: translateY(-5px);
+}
+
+/* ====Layout==== */
+.formation{
+  
+  background-color: #1d6c9a;
+background-image: linear-gradient(135deg, #1d6c9a 0%, #9599E2 24%, #be9fea 49%, #619aeb 75%);
+
+}
